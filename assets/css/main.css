@@ -79,7 +79,7 @@ body.simple-portfolio,
 .simple-portfolio .site-footer { background-color: var(--portfolio-cream); }
 
 .simple-portfolio main.container {
-  max-width: 760px;
+  max-width: 988px;
   padding: 0 44px;
 }
 
