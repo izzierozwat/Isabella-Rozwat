@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Team design project: a lightweight 3D-printed PLA bridge designed and tested to carry a 23 kg midpoint load.">
+  <title>PLA Bridge Design | Isabella Rozwat</title>
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"><link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"><link href="../assets/css/main.css" rel="stylesheet">
+</head><body class="simple-portfolio project-page"><main class="container">
+  <a class="back-link" href="../index.html#projects"><i class="bi bi-arrow-left" aria-hidden="true"></i> All projects</a>
+  <header class="project-hero"><div class="project-hero-copy"><p class="eyebrow">Mechanics of Materials · CIV_ENV 216 · Team design project · Fall 2026</p><h1>PLA Bridge Design</h1><p class="project-lead">A lightweight, modular 3D-printed bridge designed around a 23 kg midpoint load and verified through physical testing.</p></div><img class="project-hero-image bridge-hero-image" src="../assets/img/portfolio/bridge-cad-assembled.png" alt="CAD model of the assembled bridge with two parallel I-beams and transverse braces"></header>
+  <div class="project-sections">
+    <section><h2>Overview</h2><p>For a team project in Mechanics of Materials (CIV_ENV 216), we designed, fabricated, and tested a PLA bridge for a concentrated load at midspan. We first considered a Howe truss, then chose a simpler two-rail beam design to meet the 23 kg requirement with less structural complexity and material.</p></section>
+    <section><h2>Goals</h2><ul><li>Carry a centered 23 kg load while keeping midpoint deflection below 10 mm.</li><li>Balance structural strength with low mass and material use.</li><li>Fit the bridge components within the available 256 × 256 × 256 mm printer.</li><li>Compare measured behavior with theoretical predictions.</li></ul></section>
+    <section><h2>Design</h2><p>The final 431.8 mm-long bridge uses two parallel longitudinal I-beams connected by six transverse I-beam braces. It was split into three printed sections and assembled with four brackets placed away from the center, where bending moment is highest. Preliminary tests showed that short brackets caused rotation and deflection at the joints, so we lengthened them for the final design.</p><p>The bridge was printed flat in PLA with 20% gyroid infill, six wall loops, five top and bottom layers, and a 0.2 mm layer height. The final assembly weighed 0.319 kg.</p></section>
+    <section class="prototype-gallery bridge-gallery" aria-labelledby="bridge-gallery-heading">
+      <h2 id="bridge-gallery-heading">Design and testing</h2>
+      <div class="prototype-images">
+        <figure><img src="../assets/img/portfolio/bridge-cad-exploded.png" alt="Exploded CAD view of the bridge sections and connecting brackets"><figcaption>Exploded CAD view showing the three bridge sections and bracket connections.</figcaption></figure>
+        <figure><img src="../assets/img/portfolio/bridge-load-test.jpeg" alt="Bridge under a 23 kilogram midpoint load, with a ruler measuring deflection"><figcaption>Final load test at 23 kg; the measured midpoint deflection was 5 mm.</figcaption></figure>
+        <figure><img src="../assets/img/portfolio/bridge-load-deflection.png" alt="Graph comparing predicted and measured bridge deflection from 6 to 23 kilograms"><figcaption>Graph comparing measured and predicted midpoint deflection across the load steps.</figcaption></figure>
+      </div>
+    </section>
+    <section><h2>Outcomes</h2><p>The assembled bridge carried the full 23 kg test load with 5 mm of midpoint deflection, half the 10 mm limit. At 23 kg, the model predicted 3.422 mm; the measured deflection was 5 mm. The design met the load and stiffness criteria, and testing highlighted how bracket fit and joint stiffness affect a segmented structure’s real behavior.</p></section>
+  </div>
+  <footer class="site-footer"><a href="../index.html">Isabella Rozwat</a></footer>
+</main></body></html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Differential Sprocket Adapter design for Northwestern Formula Racing, including CAD, FEA, and drivetrain integration.">
+  <title>Differential Sprocket Adapter | Isabella Rozwat</title>
+  <link rel="icon" href="../assets/img/favicon.png">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"><link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"><link href="../assets/css/main.css" rel="stylesheet">
+</head><body class="simple-portfolio project-page"><main class="container">
+  <a class="back-link" href="../index.html#projects"><i class="bi bi-arrow-left" aria-hidden="true"></i> All projects</a>
+  <header class="project-hero"><div class="project-hero-copy"><p class="eyebrow">Northwestern Formula Racing · Drivetrain</p><h1>Differential Sprocket Adapter</h1><p class="project-lead">A lightweight three-spoke adapter that transfers torque between the differential and its sprocket.</p></div><img class="project-hero-image dsa-hero-image" src="../assets/img/portfolio/IMG_6869.jpeg" alt="Formula Racing assembly fixture and machined components"></header>
+  <div class="project-sections">
+    <section><h2>Overview</h2><p>The Differential Sprocket Adapter (DSA) connects the differential’s spline to the sprocket’s six mounting holes, transferring drivetrain torque. This design focused on reducing mass while maintaining strength and integrating cleanly with the surrounding drivetrain.</p></section>
+    <section><h2>Goals</h2><ul><li>Connect the differential spline to the six-hole sprocket using a three-spoke design.</li><li>Minimize mass while maintaining a factor of safety above 1.5.</li><li>Meet a service-life target of more than 400,000 cycles under 4,800 N per bolt.</li><li>Use finite element analysis to refine geometry and check the design.</li><li>Ensure concentric mounting and remove sharp or interfering edges.</li></ul></section>
+    <section><h2>Design</h2><p>The DSA was designed in 7075-T6 aluminum with three spokes and a central spline interface. Underside hole inserts let the sprocket attach with smaller 1/4-28 hardware, reducing mass. Tabs help locate the sprocket concentrically, while chamfers and fillets address burrs, sharp edges, and mounting interference.</p><p>The team updated the finite element model to apply bolt forces and opposing sprocket forces at the inserts. Final mass of 97.14 g with a 47.44 g reduction from the previous year.</p></section>
+    <section class="prototype-gallery" aria-labelledby="dsa-gallery-heading">
+      <h2 id="dsa-gallery-heading">Design and fabrication</h2>
+      <div class="prototype-images">
+        <figure><img src="../assets/img/portfolio/dsa-drivetrain-cad.jpeg" alt="CAD view showing the DSA installed between the sprocket and differential"><figcaption>Drivetrain CAD view showing how the adapter fits between the sprocket and differential.</figcaption></figure>
+        <figure><img src="../assets/img/portfolio/dsa-fos-analysis.jpeg" alt="Finite element factor of safety plot for the DSA"><figcaption>Finite element factor of safety result: 4.8</figcaption></figure>
+        <figure><img src="../assets/img/portfolio/IMG_6704.jpeg" alt="CNC machine tooling used during DSA machining work"><figcaption>CNC machining setup for the adapter work.</figcaption></figure>
+        <figure><img src="../assets/img/portfolio/IMG_6707.jpeg" alt="Differential sprocket and machined adapter sample held side by side"><figcaption>Checking the machined adapter against the sprocket mounting geometry.</figcaption></figure>
+        <figure><img src="../assets/img/portfolio/IMG_6708.jpeg" alt="Three-spoke adapter sample fitted to a sprocket"><figcaption>Adapter sample fitted at the sprocket interface.</figcaption></figure>
+        <figure><img src="../assets/img/portfolio/IMG_6869.jpeg" alt="Assembly fixture and machined components in the workshop"><figcaption>Assembly fixture and machined components in the workshop.</figcaption></figure>
+      </div>
+    </section>
+    <section><h2>Outcomes</h2><p>The DSA was used in the final car and had no issues during competition, making it a successful drivetrain component. The design review’s finite element analysis reported a minimum factor of safety of 4.8, exceeding the stated goal of 1.5.</p></section>
+  </div>
+  <footer class="site-footer"><a href="../index.html">Isabella Rozwat</a></footer>
+</main></body></html>
